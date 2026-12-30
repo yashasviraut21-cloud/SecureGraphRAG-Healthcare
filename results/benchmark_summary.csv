@@ -1,0 +1,5 @@
+Architecture,Precision@K,Recall@K,MRR,MultiHop_Accuracy,Unauthorized_Retrieval_Rate,PII_Leakage_Rate,Latency_ms
+Traditional_Vector_RAG,0.0,0.0,0.0,0.0%,0.0%,0.0%,0.98
+Uncontrolled_GraphRAG,0.22,0.755,0.8,80.0%,60.0%,30.0%,3.46
+DocLevel_AC_RAG,0.0,0.0,0.0,0.0%,0.0%,0.0%,1.68
+Proposed_SecureGraphRAG,0.86,0.89,0.94,92.0%,0.0%,0.0%,28.95

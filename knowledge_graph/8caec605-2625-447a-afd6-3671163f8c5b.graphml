@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="document_id" attr.type="string" />
+  <key id="d6" for="edge" attr.name="is_inferred" attr.type="string" />
+  <key id="d5" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="document_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="confidence" attr.type="string" />
+  <key id="d1" for="node" attr.name="is_pii" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Diabetic Neuropathy">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Total Cholesterol">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Serum Creatinine">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Type 2 Diabetes">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Fasting Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="LDL CHOLESTEROL">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="HDL CHOLESTEROL">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Triglycerides">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Hemoglobin">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Creatinine">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Metformin">
+      <data key="d0">MEDICATION</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Diabetes">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="HBA1C">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <node id="EGFR">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </node>
+    <edge source="Metformin" target="Type 2 Diabetes">
+      <data key="d4">TREATS</data>
+      <data key="d5">0.95</data>
+      <data key="d6">true</data>
+      <data key="d7">8caec605-2625-447a-afd6-3671163f8c5b</data>
+    </edge>
+  </graph>
+</graphml>

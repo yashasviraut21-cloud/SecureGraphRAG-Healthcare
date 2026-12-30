@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="document_id" attr.type="string" />
+  <key id="d6" for="edge" attr.name="is_inferred" attr.type="string" />
+  <key id="d5" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="document_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="confidence" attr.type="string" />
+  <key id="d1" for="node" attr.name="is_pii" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Synthetic Patient C">
+      <data key="d0">PATIENT</data>
+      <data key="d1">true</data>
+      <data key="d2">0.95</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="ONC-9011">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">true</data>
+      <data key="d2">0.98</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="Clinical Notes">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="Consultation">
+      <data key="d0">CLINICAL_EVENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="Weight Loss">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="Fatigue">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="Cough">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <node id="EGFR">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </node>
+    <edge source="Synthetic Patient C" target="Consultation">
+      <data key="d4">ATTENDED</data>
+      <data key="d5">0.92</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+    <edge source="Synthetic Patient C" target="Weight Loss">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+    <edge source="Synthetic Patient C" target="Fatigue">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+    <edge source="Synthetic Patient C" target="Cough">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+    <edge source="Consultation" target="ONC-9011">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+    <edge source="Consultation" target="Clinical Notes">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">88f71815-18ee-4f73-ad06-ba7ffed2c4f9</data>
+    </edge>
+  </graph>
+</graphml>

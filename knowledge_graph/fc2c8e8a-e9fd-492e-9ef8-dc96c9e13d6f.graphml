@@ -1,0 +1,349 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="document_id" attr.type="string" />
+  <key id="d6" for="edge" attr.name="is_inferred" attr.type="string" />
+  <key id="d5" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="document_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="confidence" attr.type="string" />
+  <key id="d1" for="node" attr.name="is_pii" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Synthetic Patient B">
+      <data key="d0">PATIENT</data>
+      <data key="d1">true</data>
+      <data key="d2">0.95</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="CARD-0042">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">true</data>
+      <data key="d2">0.98</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="135 mg/dL">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="7.8%">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="1.05 mg/dL">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Lifestyle Modification">
+      <data key="d0">TREATMENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Dietary Counseling">
+      <data key="d0">TREATMENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Diabetes Mellitus">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Total Cholesterol">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Serum Creatinine">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Type 2 Diabetes">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Fasting Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="LDL CHOLESTEROL">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Follow-Up Visit">
+      <data key="d0">CLINICAL_EVENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Hyperlipidemia">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Hypertension">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Atorvastatin">
+      <data key="d0">MEDICATION</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Consultation">
+      <data key="d0">CLINICAL_EVENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Vital Signs">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Lisinopril">
+      <data key="d0">MEDICATION</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Creatinine">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Metformin">
+      <data key="d0">MEDICATION</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Diabetes">
+      <data key="d0">DISEASE</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Troponin">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Dyspnea">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="HBA1C">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="210 mg/dL">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">false</data>
+      <data key="d2">0.5</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="132 mg/dL">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">false</data>
+      <data key="d2">0.5</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <node id="0.01 ng/mL">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">false</data>
+      <data key="d2">0.5</data>
+      <data key="d3">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </node>
+    <edge source="Synthetic Patient B" target="Follow-Up Visit">
+      <data key="d4">ATTENDED</data>
+      <data key="d5">0.92</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Consultation">
+      <data key="d4">ATTENDED</data>
+      <data key="d5">0.92</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Dyspnea">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Diabetes Mellitus">
+      <data key="d4">DIAGNOSED_WITH</data>
+      <data key="d5">0.9</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Type 2 Diabetes">
+      <data key="d4">DIAGNOSED_WITH</data>
+      <data key="d5">0.9</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Hyperlipidemia">
+      <data key="d4">DIAGNOSED_WITH</data>
+      <data key="d5">0.9</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Hypertension">
+      <data key="d4">DIAGNOSED_WITH</data>
+      <data key="d5">0.9</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Diabetes">
+      <data key="d4">DIAGNOSED_WITH</data>
+      <data key="d5">0.9</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Atorvastatin">
+      <data key="d4">PRESCRIBED</data>
+      <data key="d5">0.89</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Lisinopril">
+      <data key="d4">PRESCRIBED</data>
+      <data key="d5">0.89</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Synthetic Patient B" target="Metformin">
+      <data key="d4">PRESCRIBED</data>
+      <data key="d5">0.89</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Total Cholesterol" target="210 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Serum Creatinine" target="1.05 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Fasting Glucose" target="135 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="LDL CHOLESTEROL" target="132 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Follow-Up Visit" target="CARD-0042">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Follow-Up Visit" target="Vital Signs">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Atorvastatin" target="Hyperlipidemia">
+      <data key="d4">TREATS</data>
+      <data key="d5">0.95</data>
+      <data key="d6">true</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Consultation" target="CARD-0042">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Consultation" target="Vital Signs">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Lisinopril" target="Hypertension">
+      <data key="d4">TREATS</data>
+      <data key="d5">0.95</data>
+      <data key="d6">true</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Creatinine" target="1.05 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Metformin" target="Type 2 Diabetes">
+      <data key="d4">TREATS</data>
+      <data key="d5">0.95</data>
+      <data key="d6">true</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Troponin" target="0.01 ng/mL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="Glucose" target="135 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+    <edge source="HBA1C" target="7.8%">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">fc2c8e8a-e9fd-492e-9ef8-dc96c9e13d6f</data>
+    </edge>
+  </graph>
+</graphml>

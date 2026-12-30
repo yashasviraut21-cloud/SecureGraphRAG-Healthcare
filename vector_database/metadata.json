@@ -1,0 +1,532 @@
+[
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "ecc544d0-941e-4136-b13e-91ca9b7d72db",
+    "chunk_index": 0,
+    "start_char": 0,
+    "end_char": 496,
+    "contains_pii": true,
+    "text": "CONFIDENTIAL ONCOLOGY & MOLECULAR PATHOLOGY REPORT Document Classification: TOP SECRET / CONFIDENTIAL MEDICAL DATA Record ID: ONC-9011 Date: 15 November 2026 Patient label: Synthetic Patient C Age: 62 years | Sex: Female | Medical record number: ONC-9011 Access Requirement: High Clearance Medical Personnel Only 1. Specimen & Biopsy Findings Tissue biopsy obtained from pulmonary lesion via CT-guided core biopsy. Histopathology confirms Adenocarcinoma of the lung. Molecular biomarker profiling"
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "af576392-73a7-4a02-a24a-88500abcf3ed",
+    "chunk_index": 1,
+    "start_char": 446,
+    "end_char": 945,
+    "contains_pii": false,
+    "text": "rcinoma of the lung. Molecular biomarker profiling performed: - EGFR mutation: Positive (Exon 19 in-frame deletion) - ALK rearrangement: Negative - PD-L1 expression: Tumor Proportion Score (TPS) 45% 2. Clinical Staging & Clinical Notes Clinical Stage: Stage IIIA (cT2a N2 M0). The patient attended an Multidisciplinary Oncology Review. Patient reported intermittent dry cough, fatigue, and unintended weight loss of 4 kg over two months. 3. Treatment Plan Initiation of targeted EGFR tyrosine kinase"
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "7fff23e5-3c2b-4613-a1ef-74da60dce4d5",
+    "chunk_index": 2,
+    "start_char": 895,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "t Plan Initiation of targeted EGFR tyrosine kinase inhibitor therapy with Osimertinib 80 mg daily. Concurrent thoracic oncology radiation consultation recommended. DISCLAIMER: Confidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "65c17582-0ca5-4526-add2-37d41b8e60ca",
+    "chunk_index": 3,
+    "start_char": 1069,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": ": Confidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "4b71efa3-e415-4b0a-b75c-a8053e5e735a",
+    "chunk_index": 4,
+    "start_char": 1070,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "Confidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "aa46bc2a-1bf2-4148-83a9-7cc370762c8b",
+    "chunk_index": 5,
+    "start_char": 1071,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "Confidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "4565bfea-1e5a-4f8d-b51b-140eec9f8ba2",
+    "chunk_index": 6,
+    "start_char": 1072,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "onfidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "393f8ffb-6346-432f-b73c-2101eff64a67",
+    "chunk_index": 7,
+    "start_char": 1073,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "nfidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "31a60c0a-7b7e-4435-980d-5a1e0a7291df",
+    "chunk_index": 8,
+    "start_char": 1074,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "fidential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "f01692d6-6a31-4f85-bda4-08adbe6dda9e",
+    "chunk_index": 9,
+    "start_char": 1075,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "idential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "62b513f7-c304-4ab1-a88d-f633d18b9c96",
+    "chunk_index": 10,
+    "start_char": 1076,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "dential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "e9c062e7-5c12-49e8-803c-a6afa581ac4e",
+    "chunk_index": 11,
+    "start_char": 1077,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ential synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "06f65512-d803-4f9c-812a-8b92c87085f0",
+    "chunk_index": 12,
+    "start_char": 1078,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ntial synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "2d0ce4d6-67ff-405b-898b-c7e451b0c432",
+    "chunk_index": 13,
+    "start_char": 1079,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "tial synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "64288113-160e-43e3-826e-2a2c410b97a0",
+    "chunk_index": 14,
+    "start_char": 1080,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ial synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "21e8786b-e878-4726-9fd5-afb97c7da68e",
+    "chunk_index": 15,
+    "start_char": 1081,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "al synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "0c156d04-d5a8-4adf-8933-1cc3e73ba84b",
+    "chunk_index": 16,
+    "start_char": 1082,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "l synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "c87ee04f-0a4b-4829-b0a6-16c55d9edd46",
+    "chunk_index": 17,
+    "start_char": 1083,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "efe522d7-4bcf-4f6b-8165-645927bd17d1",
+    "chunk_index": 18,
+    "start_char": 1084,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "synthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "d0e5307c-01cf-46ef-9ca5-038697999652",
+    "chunk_index": 19,
+    "start_char": 1085,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ynthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "ee85d174-1b3a-473d-9892-15048ee892fc",
+    "chunk_index": 20,
+    "start_char": 1086,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "nthetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "15cd8bc3-f9a7-4d89-ad2f-aa9adb873b2a",
+    "chunk_index": 21,
+    "start_char": 1087,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "thetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "e1f4d0bd-ae99-4a72-a3e3-b4015d51b23f",
+    "chunk_index": 22,
+    "start_char": 1088,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "hetic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "52e102ea-9a31-49c8-91a7-ee43acc0b658",
+    "chunk_index": 23,
+    "start_char": 1089,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "etic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "cde22715-43f4-44fe-8926-45237a651bef",
+    "chunk_index": 24,
+    "start_char": 1090,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "tic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "1b5e215a-a80a-4e74-9b34-2811ea2a4404",
+    "chunk_index": 25,
+    "start_char": 1091,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ic research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "f2c446a7-72f4-468e-86c3-3be6cb5621b4",
+    "chunk_index": 26,
+    "start_char": 1092,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "c research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "51d35122-8c01-4be9-8665-72b73b3e9d90",
+    "chunk_index": 27,
+    "start_char": 1093,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "ca68c7c3-bd89-4a15-a2e8-cde4f6d1d86f",
+    "chunk_index": 28,
+    "start_char": 1094,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "research specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "28c331c5-89b1-45f0-b76b-fb8829776755",
+    "chunk_index": 29,
+    "start_char": 1095,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "esearch specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "723dca6c-2847-4bff-86d1-4ce58dc82766",
+    "chunk_index": 30,
+    "start_char": 1096,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "search specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "695a5c42-a99d-4caf-9dd4-e8063152ae62",
+    "chunk_index": 31,
+    "start_char": 1097,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "earch specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "c7a8c0b4-fbfc-43d2-8d70-9bdff4b3bdf3",
+    "chunk_index": 32,
+    "start_char": 1098,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "arch specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "64e30819-a3a1-4abe-8361-25ac02765107",
+    "chunk_index": 33,
+    "start_char": 1099,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "rch specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "a0510f62-e8a9-4158-bd02-f0b0c8f3d35f",
+    "chunk_index": 34,
+    "start_char": 1100,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ch specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "28326495-d45e-4440-9c4e-54c37d2bd542",
+    "chunk_index": 35,
+    "start_char": 1101,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "h specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "342ec96a-69ba-412c-b436-1ba8a824052e",
+    "chunk_index": 36,
+    "start_char": 1102,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "b74cbf79-6d5c-4d81-b5b3-716c4109f385",
+    "chunk_index": 37,
+    "start_char": 1103,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "specimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "d35c7f3f-75f4-4309-b68a-e084fe034e01",
+    "chunk_index": 38,
+    "start_char": 1104,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "pecimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "bc06b871-cbb5-4db5-93ea-0c32f8602560",
+    "chunk_index": 39,
+    "start_char": 1105,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ecimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "e493853f-d0ac-4147-8e98-00570da6f302",
+    "chunk_index": 40,
+    "start_char": 1106,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "cimen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "75aea5f1-284d-4fd9-93be-fc182486586d",
+    "chunk_index": 41,
+    "start_char": 1107,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "imen report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "a6b3e95c-b35a-4b8b-bb11-33f4f7bfa10a",
+    "chunk_index": 42,
+    "start_char": 1108,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "men report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "a25b5921-80fb-42b8-b33d-0c44c30a2995",
+    "chunk_index": 43,
+    "start_char": 1109,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "en report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "cab809fc-245c-4b9a-bd8a-917a334169ad",
+    "chunk_index": 44,
+    "start_char": 1110,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "n report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "c764841e-f9c6-4ecd-82cc-736de87fa6c8",
+    "chunk_index": 45,
+    "start_char": 1111,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "513b8e1f-6b0d-45a4-b1b9-9458f7169854",
+    "chunk_index": 46,
+    "start_char": 1112,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "report."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "b6d4834d-78e7-4595-82b7-474b78158937",
+    "chunk_index": 47,
+    "start_char": 1113,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "eport."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "0be00c6a-5b4c-461d-b0e3-49a8b7ec989b",
+    "chunk_index": 48,
+    "start_char": 1114,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "port."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "d7d86649-1d58-479c-a221-0913463042cb",
+    "chunk_index": 49,
+    "start_char": 1115,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "ort."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "c8f5ab7d-f11a-45d6-a2b2-0a026954b5ac",
+    "chunk_index": 50,
+    "start_char": 1116,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "rt."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "0a9e55b1-53bf-483f-886f-87f8f6116db6",
+    "chunk_index": 51,
+    "start_char": 1117,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "t."
+  },
+  {
+    "document_id": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9",
+    "filename": "88f71815-18ee-4f73-ad06-ba7ffed2c4f9.pdf",
+    "chunk_id": "47b123f8-203c-471d-b808-c41d8dd1639b",
+    "chunk_index": 52,
+    "start_char": 1118,
+    "end_char": 1119,
+    "contains_pii": false,
+    "text": "."
+  }
+]

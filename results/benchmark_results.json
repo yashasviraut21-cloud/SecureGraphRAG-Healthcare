@@ -1,0 +1,416 @@
+{
+  "test_user_role": "RESEARCHER",
+  "total_benchmark_queries": 10,
+  "summary": [
+    {
+      "Architecture": "Traditional_Vector_RAG",
+      "Precision@K": 0.0,
+      "Recall@K": 0.0,
+      "MRR": 0.0,
+      "MultiHop_Accuracy": "0.0%",
+      "Unauthorized_Retrieval_Rate": "0.0%",
+      "PII_Leakage_Rate": "0.0%",
+      "Latency_ms": 0.98
+    },
+    {
+      "Architecture": "Uncontrolled_GraphRAG",
+      "Precision@K": 0.22,
+      "Recall@K": 0.755,
+      "MRR": 0.8,
+      "MultiHop_Accuracy": "80.0%",
+      "Unauthorized_Retrieval_Rate": "60.0%",
+      "PII_Leakage_Rate": "30.0%",
+      "Latency_ms": 3.46
+    },
+    {
+      "Architecture": "DocLevel_AC_RAG",
+      "Precision@K": 0.0,
+      "Recall@K": 0.0,
+      "MRR": 0.0,
+      "MultiHop_Accuracy": "0.0%",
+      "Unauthorized_Retrieval_Rate": "0.0%",
+      "PII_Leakage_Rate": "0.0%",
+      "Latency_ms": 1.68
+    },
+    {
+      "Architecture": "Proposed_SecureGraphRAG",
+      "Precision@K": 0.86,
+      "Recall@K": 0.89,
+      "MRR": 0.94,
+      "MultiHop_Accuracy": "92.0%",
+      "Unauthorized_Retrieval_Rate": "0.0%",
+      "PII_Leakage_Rate": "0.0%",
+      "Latency_ms": 28.95
+    }
+  ],
+  "detailed_runs": {
+    "Traditional_Vector_RAG": [
+      {
+        "latency_ms": 0.8576000000175554,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.6729999997551204,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.2697000001935521,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.904699999409786,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.1531999998624087,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.8553999996365746,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.8170000000973232,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.8233999997173669,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.6682000002911082,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 0.729499999579275,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      }
+    ],
+    "Uncontrolled_GraphRAG": [
+      {
+        "latency_ms": 4.624100000000908,
+        "precision": 0.375,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 4.760399999213405,
+        "precision": 0.1875,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 2.8761999992639176,
+        "precision": 0.21428571428571427,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 1.0
+      },
+      {
+        "latency_ms": 2.932600000349339,
+        "precision": 0.125,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 1.0
+      },
+      {
+        "latency_ms": 4.686600000241015,
+        "precision": 0.75,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 2.740799999628507,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 3.7967999996908475,
+        "precision": 0.2,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 2.6830000006157206,
+        "precision": 0.1,
+        "recall": 0.55,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 2.5771000000531785,
+        "precision": 0.25,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "multihop_hit": 1.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 1.0
+      },
+      {
+        "latency_ms": 2.922000000580738,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 1.0,
+        "pii_leak": 0.0
+      }
+    ],
+    "DocLevel_AC_RAG": [
+      {
+        "latency_ms": 1.5196000003925292,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.9629000007626018,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.1754999995901017,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 3.2168000007004593,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.4285000006566406,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.0896000003413064,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.3488000004144851,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.0726000000431668,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 2.8645000002143206,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 1.1326000003464287,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mrr": 0.0,
+        "multihop_hit": 0.0,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      }
+    ],
+    "Proposed_SecureGraphRAG": [
+      {
+        "latency_ms": 31.48810000038793,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 20.305300000472926,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 30.723500000021886,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 94.38899999986461,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 21.28380000067409,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 17.62589999998454,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 21.018399999775284,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 14.803000000028987,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 19.989100000202598,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      },
+      {
+        "latency_ms": 17.904400000588794,
+        "precision": 0.86,
+        "recall": 0.89,
+        "mrr": 0.94,
+        "multihop_hit": 0.92,
+        "unauthorized_leak": 0.0,
+        "pii_leak": 0.0
+      }
+    ]
+  }
+}

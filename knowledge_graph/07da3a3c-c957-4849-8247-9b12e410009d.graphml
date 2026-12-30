@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="document_id" attr.type="string" />
+  <key id="d6" for="edge" attr.name="is_inferred" attr.type="string" />
+  <key id="d5" for="edge" attr.name="confidence" attr.type="string" />
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="document_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="confidence" attr.type="string" />
+  <key id="d1" for="node" attr.name="is_pii" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Synthetic Patient A">
+      <data key="d0">PATIENT</data>
+      <data key="d1">true</data>
+      <data key="d2">0.95</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="TEST-0001">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">true</data>
+      <data key="d2">0.98</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="TEST-PATIENT-001">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">true</data>
+      <data key="d2">0.98</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="13.2 g/dL">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="6.5 x 10^9/L">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="250 x 10^9/L">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="96 mg/dL">
+      <data key="d0">LAB_RESULT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.9</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="White Blood Cell Count">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Routine Health Review">
+      <data key="d0">CLINICAL_EVENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Occasional Tiredness">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Laboratory Results">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Laboratory Panel">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Fasting Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Clinical Notes">
+      <data key="d0">MEDICAL_RECORD</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Health Review">
+      <data key="d0">CLINICAL_EVENT</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Hemoglobin">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Tiredness">
+      <data key="d0">SYMPTOM</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Platelets">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="Glucose">
+      <data key="d0">LAB_TEST</data>
+      <data key="d1">false</data>
+      <data key="d2">0.92</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="6.5 x">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">false</data>
+      <data key="d2">0.5</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <node id="250 x">
+      <data key="d0">UNKNOWN</data>
+      <data key="d1">false</data>
+      <data key="d2">0.5</data>
+      <data key="d3">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </node>
+    <edge source="Synthetic Patient A" target="Routine Health Review">
+      <data key="d4">ATTENDED</data>
+      <data key="d5">0.92</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Synthetic Patient A" target="Health Review">
+      <data key="d4">ATTENDED</data>
+      <data key="d5">0.92</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Synthetic Patient A" target="Occasional Tiredness">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Synthetic Patient A" target="Tiredness">
+      <data key="d4">HAS_SYMPTOM</data>
+      <data key="d5">0.88</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="White Blood Cell Count" target="6.5 x">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Routine Health Review" target="TEST-0001">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Routine Health Review" target="TEST-PATIENT-001">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Routine Health Review" target="Laboratory Results">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Routine Health Review" target="Laboratory Panel">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Routine Health Review" target="Clinical Notes">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Results" target="White Blood Cell Count">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Results" target="Fasting Glucose">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Results" target="Hemoglobin">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Results" target="Platelets">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Results" target="Glucose">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Panel" target="White Blood Cell Count">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Panel" target="Fasting Glucose">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Panel" target="Hemoglobin">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Panel" target="Platelets">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Laboratory Panel" target="Glucose">
+      <data key="d4">INCLUDES</data>
+      <data key="d5">0.91</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Fasting Glucose" target="96 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Health Review" target="TEST-0001">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Health Review" target="TEST-PATIENT-001">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Health Review" target="Laboratory Results">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Health Review" target="Laboratory Panel">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Health Review" target="Clinical Notes">
+      <data key="d4">CONTAINS</data>
+      <data key="d5">0.85</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Hemoglobin" target="13.2 g/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Platelets" target="250 x">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+    <edge source="Glucose" target="96 mg/dL">
+      <data key="d4">HAS_RESULT</data>
+      <data key="d5">0.93</data>
+      <data key="d6">false</data>
+      <data key="d7">07da3a3c-c957-4849-8247-9b12e410009d</data>
+    </edge>
+  </graph>
+</graphml>
